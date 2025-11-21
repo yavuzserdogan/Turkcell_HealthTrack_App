@@ -1,0 +1,21 @@
+entry_id,user_id,date,note,mood
+J1,U1,2025-11-01,Kendimi enerjik hissediyorum.,Pozitif
+J2,U1,2025-11-03,Biraz yorgunum ama motiveyim.,Nötr
+J3,U2,2025-11-02,Koşu sonrası çok iyi hissediyorum.,Pozitif
+J4,U2,2025-11-04,Bugün biraz stresliydim.,Negatif
+J5,U3,2025-11-02,Uyku düzenim bozuk.,Negatif
+J6,U3,2025-11-05,Daha iyi hissediyorum.,Nötr
+J7,U4,2025-11-01,Verimli bir gün.,Pozitif
+J8,U4,2025-11-04,Biraz halsizdim.,Negatif
+J9,U5,2025-11-02,Hava güzel yürüyüş yaptım.,Pozitif
+J10,U5,2025-11-05,Kendimi yorgun hissediyorum.,Nötr
+J11,U6,2025-11-01,İşim yoğundu.,Negatif
+J12,U6,2025-11-03,Keyifli bir gün.,Pozitif
+J13,U7,2025-11-02,Sporda çok iyiydim.,Pozitif
+J14,U7,2025-11-05,Az uykuyla idare ettim.,Nötr
+J15,U8,2025-11-01,Toplantılar yorucu geçti.,Negatif
+J16,U8,2025-11-03,Akşam yürüyüşü iyi geldi.,Pozitif
+J17,U9,2025-11-02,Ekran sürem çok fazlaydı.,Negatif
+J18,U9,2025-11-04,Verimli çalıştım.,Pozitif
+J19,U10,2025-11-01,Erken uyandım iyiyim.,Pozitif
+J20,U10,2025-11-05,Biraz moralsizim.,Negatif

@@ -1,0 +1,11 @@
+rec_id,user_id,message,category,impact_score
+R1,U1,Bugün bir miktar daha fazla adım atabilirsin.,aktivite,15
+R2,U2,Su alımını biraz artırmayı deneyebilirsin.,su,10
+R3,U3,Ekran süren yüksek kısa molalar ver.,ekran,12
+R4,U4,Uyku süreni artırmak sana iyi gelir.,uyku,18
+R5,U5,Hareketliliğini korumaya devam et!,aktivite,20
+R6,U6,Bugün biraz daha su iç.,su,8
+R7,U7,Ekrandan uzak kısa yürüyüşler yap.,denge,14
+R8,U8,Uyku düzenin iyi gidiyor böyle devam!,uyku,10
+R9,U9,Adım sayın düşük mini hedef belirle.,aktivite,12
+R10,U10,Kısa molalarla ekran süreni azalt.,ekran,15

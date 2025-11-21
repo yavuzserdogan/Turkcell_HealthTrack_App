@@ -1,0 +1,11 @@
+user_id,name,surname,email,age,gender,city,activity_level,passwordHash
+U1,Ayşe,Yılmaz,ayse@example.com,25,Kadın,Istanbul,Orta,12345
+U2,Ali,Demir,ali@example.com,28,Erkek,Ankara,Yüksek,12345
+U3,Deniz,Kaya,deniz@example.com,24,Kadın,Izmir,Düşük,12345
+U4,Mert,Çelik,mert@example.com,30,Erkek,Bursa,Orta,12345
+U5,Ece,Aydın,ece@example.com,27,Kadın,Antalya,Yüksek,12345
+U6,Furkan,Taş,furkan@example.com,26,Erkek,Istanbul,Düşük,12345
+U7,Zeynep,Bozkurt,zeynep@example.com,29,Kadın,Ankara,Orta,12345
+U8,Kaan,Ersoy,kaan@example.com,23,Erkek,Izmir,Yüksek,12345
+U9,Selin,Uzun,selin@example.com,31,Kadın,Antalya,Orta,12345
+U10,Batu,Karaca,batu@example.com,22,Erkek,Bursa,Düşük,12345
